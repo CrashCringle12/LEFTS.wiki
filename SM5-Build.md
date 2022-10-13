@@ -1,6 +1,6 @@
 # ** THIS PAGE WILL BE UPDATED **
 
-We will be using the SM5, specifically v5.1.0-b2 (this might be -b3 by the time UPS comes around. I will let everyone know). You can download this version at https://github.com/stepmania/stepmania/releases/tag/v5.1.0-b2. Instructions for installing on macOS can be found [HERE](https://github.com/dguzek/Simply-Love-SM5/wiki/Installing-StepMania-5.1-beta-on-macOS).
+We will be using ITGMania, specifically v0.5.1 (this might be diff by the time RIGHTS comes around. I will let everyone know). You can download this version at https://github.com/itgmania/itgmania/releases/tag/v0.5.1. Instructions for installing on macOS can be found [HERE](https://www.itgmania.com/).
 We will be using the latest Simply Love (v5.1.12 at the time of writing); however, there are some tweaks that have been made to better gear it for the public cab experience. Those tweaks can be found here [tweaks](https://github.com/CrashCringle12/Simply-Love-SM5/wiki/Features). The theme is otherwise functionally identical to upstream found [HERE] (https://github.com/Simply-Love/Simply-Love-SM5)
 Some of the noteskins available on the machine can can be found here on this repo.
  
