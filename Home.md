@@ -14,7 +14,7 @@
 
 # Important Stuff
 
-**Date Poll: https://forms.gle/tPvKx4mHfbtAqquj9**
+## **Date Poll: https://forms.gle/tPvKx4mHfbtAqquj9**
 
 | Thing  | Info |
 | ------------- | ------------- |
