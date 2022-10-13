@@ -13,6 +13,9 @@
 
 
 # Important Stuff
+
+Date Poll: https://forms.gle/tPvKx4mHfbtAqquj9
+
 | Thing  | Info |
 | ------------- | ------------- |
 | Date  | TBD (Tentative: January 14th-15th)  |
