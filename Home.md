@@ -1,7 +1,9 @@
 # R.I.G.H.T.S Tournament 1
-**University Park StepMania 5 Tournament 5**<br>
-**aka: Ugh, Penn State**<br>
-**Uke Plus Seme (#bottomstruggles)**<br>
+**Rhythm Intensive Games Having Tough Stepcharts Tournament 1**<br>
+**aka Rhythm Intense Gamers Have to Test Stepcharts**<br>
+**aka rip i guess hexagons top squares**<br>
+**aka: really interesting guys hate the sun**<br>
+*open to ideas here*<br>
 **etc.**
 
 **No Banner exists quite yet so using the J.U.M.P.S 2 banner as a placeholder**
@@ -75,12 +77,12 @@ If your submissions do not meet the guidelines, they will not be accepted. So if
 
 * **Stepmania 5 Specific** As long as you don't do things that break the machine (see the rules above), you can use the following.
 
-     * **Allowed Notetypes**: Tap, Mine, Fake, Lift*
-     * **Allowed Segments**: Stops, Delays, Warps, Scroll Factor
-  * *While lifts are allowed, they are a noteskin dependent thing. Currently the noteskins we use fallback on the default noteskin which can make lifts look pretty wonky.
-  * *While attacks were allowed in the past, we've found some game breaking nuances with them and thus will be accepted on a case by case basis.
+    * * **Allowed Notetypes**: Tap, Mine, Fake, Lift*
+    * * **Allowed Segments**: Stops, Delays, Warps, Scroll Factor
+ * *While lifts are allowed, they are a noteskin dependent thing. Currently the noteskins we use fallback on the default noteskin which can make lifts look pretty wonky.
+ * *While attacks were allowed in the past, we've found some game breaking nuances with them and thus will be accepted on a case by case basis.
 
-  * If you have any questions, don't hesitate to ask either myself or dbk2. Additionally if you come across any bugs, please let us know!
+  * If you have any questions, don't hesitate to ask. Additionally if you come across any bugs, please let us know!
 
 If one of your simfiles is rejected, you will be allowed to resubmit a corrected version of the rejected file or an entirely new file. You may choose to resubmit after a rejection as many times as you like, up until submissions are closed. However, once a simfile is accepted, it may not be revised or replaced. This means you should sync your files BEFORE giving them to me.
 
