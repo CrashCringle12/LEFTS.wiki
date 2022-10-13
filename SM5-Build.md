@@ -27,14 +27,17 @@ Relevant Preferences.ini Values:
     VisualDelaySeconds=0.000000
 
 If you are intending to run SM5.1.0-b2 on an arcade machine, you may also want to set:
+
     ArcadeOptionsNavigation=1
     OnlyDedicatedMenuButtons=1
 
-Additionally, if you are writing Lua for your simfile, setting the following values will help you debug your work. You can toggle the error display, flush the log, and perform other useful scripting/debugging tasks from the Themer Menu. You can toggle into the Themer Menu by holding F3 and tapping F6. Each time thereafter, just hold F3 to bring up an overlay of available options.
+Additionally, if you are writing Lua for your simfile, setting the following values will help you debug your work. You can toggle the error display, flush the log, and perform other useful scripting/debugging tasks from the Themer Menu. You can toggle into the Themer Menu by holding F3 and tapping F6. Each time thereafter, just hold F3 to bring up an overlay of available options:
+
     IgnoredDialogs=
     ShowThemeErrors=1
  
-Finally, some settings that are specific to the Simply Love theme we'll be using are best set through the theme's UI, under Simply Love Options.
+Finally, some settings that are specific to the Simply Love theme we'll be using are best set through the theme's UI, under Simply Love Options:
+
     Preferred Style: None
     Default Game Mode: Casual
     TimingWindowAdd: 0.0015
