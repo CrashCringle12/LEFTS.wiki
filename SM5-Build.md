@@ -1,5 +1,7 @@
+# ** THIS PAGE WILL BE UPDATED **
+
 We will be using the SM5, specifically v5.1.0-b2 (this might be -b3 by the time UPS comes around. I will let everyone know). You can download this version at https://github.com/stepmania/stepmania/releases/tag/v5.1.0-b2. Instructions for installing on macOS can be found [HERE](https://github.com/dguzek/Simply-Love-SM5/wiki/Installing-StepMania-5.1-beta-on-macOS).
-We will be using the latest Simply Love (v4.8.5 at the time of writing). It can be found [HERE](https://github.com/dguzek/Simply-Love-SM5/releases/)
+We will be using the latest Simply Love (v5.1.12 at the time of writing); however, there are some tweaks that have been made to better gear it for the public cab experience. Those tweaks can be found here [tweaks](https://github.com/CrashCringle12/Simply-Love-SM5/wiki/Features). The theme is otherwise functionally identical to upstream found [HERE] (https://github.com/Simply-Love/Simply-Love-SM5)
 Some of the noteskins available on the machine can can be found here on this repo.
  
 If you'd like to configure your copy of SM5.1.0-b2 to be like the machine that will be used during the U.P.S. 5 tournament, you will need to set some values in your Preferences.ini file. The path of your Preferences.ini file depends on what operating system (Windows, macOS, Linux) you are using. More instructions can be found here https://github.com/stepmania/stepmania/wiki/Manually-Changing-Preferenceslocation
@@ -52,7 +54,7 @@ Finally, some settings that are specific to the Simply Love theme we'll be using
     Allow Screen Game Over: Yes
     Allow Solo: No
     Visual Theme: Arrows
-    Rainbow Mode: Off
+    Rainbow Mode: True
 
 # Tips for Simfile Authors
 ## Dan made up this pretty sweet Lua guide for SM5 and you should check it out if you plan on working with any this kind of stuff.
