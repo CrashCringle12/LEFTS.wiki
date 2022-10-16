@@ -185,3 +185,5 @@ There are quite a few hotels which are fairly close by. A lot of the people who 
 The closest airport is the University Park Airport which is like a 5-10 minute drive from campus. It's also a fairly small airport. 
 
 # Registrants / Simfiles
+
+Viewable in [Discord](https://discord.gg/zCzfry9yZR) 
