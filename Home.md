@@ -185,29 +185,3 @@ There are quite a few hotels which are fairly close by. A lot of the people who 
 The closest airport is the University Park Airport which is like a 5-10 minute drive from campus. It's also a fairly small airport. 
 
 # Registrants / Simfiles
-
-1. NOCH0RD / @N1CH4RD  (NJ)
-1.
-2.
-3.
-=================== 
-2. caSUS / @-CASU-  (PA)
-1.
-2.
-3.
-=================== 
-3. The last airbender  / @Azirixx  (PA)
-1.
-2.
-3.
-===================
-4. That Rimes  / @RimeTM  (PA)
-1.
-2.
-3.
-===================
-5. Professor Axis  / @CloakedPsychic (NY)
-1.
-2.
-3.
-===================
