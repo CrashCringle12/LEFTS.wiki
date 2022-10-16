@@ -42,8 +42,6 @@ Of course, you can still choose to enter after December 1st, but you will not be
 
 Note that there is a reduced entry fee for those who preregister before December 1st.
 
-## Discord Server https://discord.gg/YERrtztcmM
-
 # Simfile Guidelines
 
 **HEY, YOU SHOULD PROBABLY READ THIS BEFORE MAKING OR SUBMITTING ANY SIMFILES. YEAH, THAT MEANS YOU.**
