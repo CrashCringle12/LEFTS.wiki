@@ -13,6 +13,8 @@
 
 
 # Important Stuff
+
+## [Date Poll](https://docs.google.com/forms/d/e/1FAIpQLSdUYjQpHqK_zTwfxWKPJskusrjnsuqN_VBCL0F6oR6xrh3w2Q/viewform)
 | Thing  | Info |
 | ------------- | ------------- |
 | Date  | TBD (Tentative: January 14th-15th)  |
