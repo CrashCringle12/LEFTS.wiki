@@ -17,7 +17,7 @@
 ## [Discord](https://discord.gg/zCzfry9yZR)
 | Thing  | Info |
 | ------------- | ------------- |
-| Date  | January 14th-15th)  |
+| Date  | January 14th-15th  |
 | Times  | *Saturday: 10:00am - Whenever*  |
 | Times  | *Sunday: 11:00am - Whenever*  |
 | Fee | $10 for preregistrants / $15 at the door  |
