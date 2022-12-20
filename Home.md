@@ -1,18 +1,19 @@
 # R.I.G.H.T.S Tournament 1
+
+![Rights](https://user-images.githubusercontent.com/30600688/208770944-8c1716f9-6e78-4e49-942e-0cc7eace936d.PNG)
+### [Download Pack Here](https://drive.google.com/file/d/1q7MVjzLmMbRKF_0hzWoo1s3z6XucrkOi/view?usp=share_link)
+
+## What does R.I.G.H.T.S stand for?
 **Rhythm Intensive Games Having Toughish Stepcharts Tournament 1**<br>
 **aka Rhythm Intense Gamers Have to Test Stepcharts**<br>
 **aka rip i guess hexagons top squares**<br>
 **aka: really interesting guys hate the sun**<br>
 **aka Rhythm In Gaming: High Tech Shitposting** <br>
-**aka R.I.G.H.T.S Is Guaranteed Happy Times <br>
-**aka rudely including garish hilarity to simfiles <br>
-**aka really inviting gamers (to) have tournament (of) stepmania <br>
-*Looks like we'll have a poll to settle on the name at the tournament!<br>
+**aka R.I.G.H.T.S Is Guaranteed Happy Times** <br>
+**aka rudely including garish hilarity to simfiles** <br>
+**aka really inviting gamers (to) have tournament (of) stepmania** <br>
 
-
-![Rights](https://user-images.githubusercontent.com/30600688/208770944-8c1716f9-6e78-4e49-942e-0cc7eace936d.PNG)
-### [Download Pack Here](https://drive.google.com/file/d/1q7MVjzLmMbRKF_0hzWoo1s3z6XucrkOi/view?usp=share_link)
-
+Looks like we'll have a poll to settle on the name at the tournament! <br>
 
 # Important Stuff
 
