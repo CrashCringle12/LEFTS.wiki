@@ -15,7 +15,7 @@ Rhythm Intensive Games Having Toughish Stepcharts Tournament 1
 
 
 ![Rights](https://user-images.githubusercontent.com/30600688/208770944-8c1716f9-6e78-4e49-942e-0cc7eace936d.PNG)
-### [Download Pack Here](https://drive.google.com/file/d/1q7MVjzLmMbRKF_0hzWoo1s3z6XucrkOi/view?usp=share_link)
+### [Download Pack Here](https://drive.google.com/file/d/1ZnydjyXBU_gsXkrsJSp9cQcpm46BxPmG/view?usp=share_link)
 
 
 ## Social Media
