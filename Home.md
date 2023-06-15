@@ -14,9 +14,9 @@ Rhythm In Gaming: High Tech Shitposting 1
 Poll Winner: `Rhythm In Gaming: High Tech Shitposting`!
 
 Stream: 
-https://www.twitch.tv/videos/1707175855
-https://youtu.be/YUVbrbaUzGQ
-https://youtu.be/BUOeWMeH_nI
+https://www.twitch.tv/videos/1707175855 <br>
+https://youtu.be/YUVbrbaUzGQ <br>
+https://youtu.be/BUOeWMeH_nI <br>
 
 
 ![Rights](https://user-images.githubusercontent.com/30600688/208770944-8c1716f9-6e78-4e49-942e-0cc7eace936d.PNG)
