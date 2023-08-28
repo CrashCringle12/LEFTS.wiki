@@ -13,7 +13,7 @@ Rhythm In Gaming: High Tech Shitposting 2 ( SFW - Rhythm In Gaming: High Tech Si
 | Thing  | Info |
 | ------------- | ------------- |
 | Date  | January 27th–28th  |
-| Times  | *Saturday: 11:00am - Whenever*  |
+| Times  | *Saturday: 10:00am - Whenever*  |
 | Times  | *Sunday: 11:00am - Whenever*  |
 | Fee | $10 for preregistrants / $15 at the door  |
 | Establishment | Pollock Commons  |
