@@ -1,10 +1,8 @@
 # R.I.G.H.T.S Tournament 2
 
-Rhythm In Gaming: High Tech Shitposting 1
-
 ![RIGHTS2](https://github.com/CrashCringle12/RIGHTS/assets/30600688/4f9cba14-756e-4417-85d5-833f9d415752)
 
-
+Rhythm In Gaming: High Tech Shitposting 2 ( SFW - Rhythm In Gaming: High Tech Sillyposting 2)
 
 ## Social Media
   * [Discord](https://discord.gg/zCzfry9yZR)
