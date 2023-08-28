@@ -2,7 +2,9 @@
 
 Rhythm In Gaming: High Tech Shitposting 1
 
-![Rights](https://user-images.githubusercontent.com/30600688/208770944-8c1716f9-6e78-4e49-942e-0cc7eace936d.PNG)
+![RIGHTS2](https://github.com/CrashCringle12/RIGHTS/assets/30600688/4f9cba14-756e-4417-85d5-833f9d415752)
+
+
 
 ## Social Media
   * [Discord](https://discord.gg/zCzfry9yZR)
@@ -23,8 +25,6 @@ Rhythm In Gaming: High Tech Shitposting 1
 [U.P.S. 1](http://aaronin.jp/boards/viewtopic.php?t=11197) | [U.P.S. 2](http://aaronin.jp/boards/viewtopic.php?t=11311) | [U.P.S. 3](http://aaronin.jp/boards/viewtopic.php?t=11360) | [U.P.S. 4](http://aaronin.jp/boards/viewtopic.php?t=11385) | [U.P.S. 5](http://aaronin.jp/boards/viewtopic.php?t=11395)<br>[R.I.G.H.T.S 1](https://github.com/CrashCringle12/RIGHTS/wiki/R.I.G.H.T.S-1)
 
 # Overview
-
-Since U.P.S is not happening this year, we will be holding R.I.G.H.T.S instead! It's more or less the same thing, even at the same location, but we are now running ITGMania (which is very similar to SM5).
 
 The purpose of the R.I.G.H.T.S tournament series is to create a casual, inclusive environment that maximizes everyone's participation, regardless of skill level, while still retaining unique elements of strategy. Everyone is encouraged to enter! (Unless you smell bad or something...)
 
