@@ -1,9 +1,7 @@
 # R.I.G.H.T.S Tournament 3
+![SmallerBanner](https://github.com/user-attachments/assets/9b2922d5-a5af-4d77-826d-e8da238e5f58)
 
-![FinalMarqueeBanner](https://github.com/CrashCringle12/RIGHTS/assets/30600688/4b1e6ac1-f3e3-40a1-9e9d-6f79e900929c)
-
-# Rhythm In Gaming: High Tech Stepcharts 
-
+## Rhythm In Gaming: High Tech Stepcharts 
 
 ## Social Media
   * [Discord](https://discord.gg/zCzfry9yZR)
@@ -13,7 +11,7 @@
 
 | Thing  | Info |
 | ------------- | ------------- |
-| Date  | January 27th–28th  |
+| Date  | January 18th-19th 2025  |
 | Times  | *Saturday: 10:00am - Whenever*  |
 | Times  | *Sunday: 11:00am - Whenever*  |
 | Fee | $10 for preregistrants / $15 at the door  |
@@ -143,7 +141,7 @@ As soon as simfile is accepted into the pack, I will post it for download. Pleas
 About a week after the submission deadline, We will release a finalized tournament pack of all of the accepted simfile submissions.
 
 
-# Tournament Rules
+# Singles Tournament Rules
 
 The tournament will be a standard double-elimination bracket. A few points will be noted
 
