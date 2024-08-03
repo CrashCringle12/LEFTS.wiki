@@ -110,7 +110,7 @@ To preregister, all you need to do is send Crash Cringle or mimbiguity $10.00. F
 
 * The first option is to Venmo mimbiguity at @mimbiguity or me at @CrashCringle
 
-* The second option is to use PayPal. If you link your bank account to your PayPal account or use your PayPal balance, money will not be deducted from the transaction (this means I'll actually get all of the $10.00 you send me, instead of ~$9). Send the payment to dawnguard1234@gmail.com.
+* The second option is to use PayPal. If you link your bank account to your PayPal account or use your PayPal balance, money will not be deducted from the transaction (this means I'll actually get all of the $10.00 you send me, instead of ~$9). Send the payment to @CrashCringle (dawnguard1234@gmail.com).
 
 * Alternatively, you could mail me the money. If this is what you would prefer, then let me know and I'll PM you my mailing address.
 
