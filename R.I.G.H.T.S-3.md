@@ -228,7 +228,7 @@ This is an "all encompassing" couples tournament meaning that a chart can be one
 - OnlyOneBootcamp - A hybrid of the above typically involving 3+ players and sometimes soccer balls.
 - Other - There are a few couples songs in the pack that follow other styles entirely. If you have any questions about a song feel free to reach out.
 
-## Technical Information
+## Technical Info
 Sooo for this tournament we're basically beta testing "Routine" mode in ITGMania. This is highly experimental at the moment so appreciate all participants for participating. You're helping make dance games even greater.
 
 Routine mode is an "official" couples mode in the engine. I had to make a bunch of changes to the engine and theme for this to work and that'll be pretty apparent on arrival. If you have any questions about this feel free to @me, dm, or ask me during down time at the event.
