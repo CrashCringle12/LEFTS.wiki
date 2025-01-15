@@ -1,5 +1,5 @@
 # R.I.G.H.T.S Tournament 3
-![SmallerBanner](https://github.com/user-attachments/assets/9b2922d5-a5af-4d77-826d-e8da238e5f58)
+![FinalBannerUltimate](https://github.com/user-attachments/assets/649e121a-3d67-4bc9-b27d-0955cad378d4)
 
 ## Rhythm In Gaming: High Tech Stepcharts 
 
@@ -11,7 +11,7 @@
 | Thing  | Info |
 | ------------- | ------------- |
 | Date  | January 18th-19th 2025  |
-| Times  | *Saturday: 10:00am - Whenever*  |
+| Times  | *Saturday: 10:30am - Whenever*  |
 | Times  | *Sunday: 11:00am - Whenever*  |
 | Fee | $10 for preregistrants / $15 at the door  |
 | Establishment | Pollock Commons  |
